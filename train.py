@@ -44,7 +44,7 @@ def main():
     epochs = 10
     lr = 0.001
 
-    train_loader, val_loader = get_dataloaders()
+    train_loader, val_loader = get_dataloaders(batch_size=64, num_workers=8)
 
     # Inizializzazione modello, funzione di costo e ottimizzatore
     model = CustomNet().to(device)
