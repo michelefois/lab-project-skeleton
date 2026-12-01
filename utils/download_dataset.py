@@ -11,7 +11,7 @@ from pathlib import Path
 
 
 DATASET_URL = "http://cs231n.stanford.edu/tiny-imagenet-200.zip"
-DEFAULT_DATA_DIR = Path("tiny-imagenet")
+DEFAULT_DATA_DIR = Path("dataset")
 DATASET_NAME = "tiny-imagenet-200"
 
 
@@ -24,7 +24,7 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         default=DEFAULT_DATA_DIR,
         help="Directory where tiny-imagenet-200 will be extracted "
-        "(default: tiny-imagenet).",
+        "(default: dataset).",
     )
     parser.add_argument(
         "--force",

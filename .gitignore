@@ -175,3 +175,16 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Datasets (do not push datasets to GitHub)
+dataset/*
+!dataset/.gitkeep
+tiny-imagenet/
+
+# Model checkpoints & local artifacts
+checkpoints/*
+*.pth
+*.pt
+
+# Weights & Biases
+wandb/

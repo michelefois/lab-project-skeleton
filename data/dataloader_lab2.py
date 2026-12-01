@@ -4,7 +4,7 @@ import torch
 import torchvision.transforms as T
 from torchvision.datasets import ImageFolder
 
-def get_dataloaders(data_dir='tiny-imagenet/tiny-imagenet-200', batch_size=32, num_workers=2):
+def get_dataloaders(data_dir='dataset/tiny-imagenet-200', batch_size=32, num_workers=2):
     if not os.path.exists(data_dir):
         raise FileNotFoundError(
             f"Dataset non trovato in '{data_dir}'. "
